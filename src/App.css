@@ -28,6 +28,28 @@
   color: #61dafb;
 }
 
+.Gengar{
+  position: absolute;
+  height: 400px;
+  width: 400px;
+  bottom: 23%;
+  left: 24%; 
+  transform: translateY(50%);
+  
+ 
+}
+
+.Arceus{
+  position: absolute;
+  height: 400px;
+  width: 400px;
+  bottom: 68%;
+  right: 17%; 
+  transform: translateY(50%);
+  
+ 
+}
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
